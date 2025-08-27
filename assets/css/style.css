@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    width: 100%;
+    color: white;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(4, 16, 34);
+    display: flex;
+    align-items: center;
+    background: transparent;
+    margin-left: -10%;
+        justify-content: space-between;
+
+
+}
+
+.header .logo {
+    font-size: 30px;
+    transition: 0.5s;
+    font-weight: 800;
+    color: red;
+    margin-left: 10%;
+}
+
+.navbar a {
+    color: aliceblue;
+    margin-left: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    transition: 0.3s;
+    justify-content: space-between;
+}
+
+.navbar a:hover {
+    color: #e00d0d;
+}
+
+.home {
+    align-items: center;
+    height: 100px;
+    padding: 150px;
+    display: flex;
+    margin-top: 15%;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    background-color: black;
+    transition: 0.03s;
+
+}
+
+.home img {
+    width: 600px;
+    height: 600px;
+    margin-top: 15%;
+    margin-left: -20%;
+    transition: 0.5s;
+
+}
+
+.image img:hover {
+    transform: scale(1.05);
+}
+
+.homepage h1 {
+    font-size: 50px;
+    font-style: oblique;
+    font-weight: 600;
+    color: red;
+    margin-left: 10%;
+}
+
+.homepage h2 {
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    color: rgb(21, 141, 101);
+    margin-left: 10%;
+
+}
+
+.homepage p {
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: beige;
+    margin-left: 10%;
+}
+
+.homepage .btna ,.btnb{
+    position: relative;
+    display: inline-flex;
+    border: 2px solid red;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    width: 100px;
+    height: 30px;
+    font-size: 15px;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 10%;
+}
+
+.btna {
+    background-color: #2c3e50;
+    border: #fff;
+    color: #fff;
+}
+
+.btnb {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btna:hover, .btnb:hover {
+    background-color: #fff;
+    color: #2c3e50;
+    transform: translateY(-2px);
+}
+
+.home .social {
+    position: absolute;
+    bottom: 30px;
+    width: 140px;
+    margin-left: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.home .social a {
+    position: relative;
+    display: unset;
+    align-items: center;
+    color: red;
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+.social a:hover {
+    color: #fafafa;
+    transform: translateY(-3px);
+}
+
+
+/* ABOUT ME CSS */
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: red;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+
+.about img {
+    width: 200px;
+    border: 2px;
+    border-radius: 50%;
+}
+
+
+.dis {
+    padding: 25px;
+    border-radius: 20px;
+    width: 700px;
+    transition: 0.05s;
+}
+
+.dis p {
+    margin: 0;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.7;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+/* PORTFOLIO CSS */
+
+.port {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: red;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 5%;
+}
+
+.column{
+    display: flex;
+    justify-content: center;
+    gap: 2rem; 
+    margin-top: 5%;
+}
+
+.edu {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    padding-bottom: 5rem;
+    width: 500px;
+    height: 200px;
+    margin-top: 1%;
+
+}
+
+.edu h4 {
+    font-size: 25px;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 20%;
+}
+
+.edu ul {
+    border: 2px solid rgb(158, 92, 92);
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 50px;
+    max-width: 600px;
+}
+
+.skill {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    padding-bottom: 5rem;
+    width: 500px;
+    height: 200px;
+    margin-top: 10%;
+
+}
+
+.skill h4 {
+    font-size: 25px;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 20%;
+}
+
+.skill .sklcol {
+    border: 2px solid rgb(158, 92, 92);
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 50px;
+}
+
+.project {
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    padding-bottom: 5rem;
+    width: 500px;
+    height: 200px;
+    margin-top: 1%;
+
+}
+
+.project h4 {
+    font-size: 25px;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 20%;
+}
+
+.project .procol {
+    border: 2px solid rgb(158, 92, 92);
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 50px;
+}
+
+/* CONTACT CSS */
+
+.con .contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: red;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 10%;
+    margin-right:60%;
+    margin-bottom: 10%;
+}
+
+.con{
+    justify-content: center;
+    align-items: center;
+    display: flexbox;
+    flex-direction: column;
+    margin-left: 35%;
+}
+
+.name, .email, .phno, .address {
+    background-color: #000000;
+    padding: 20px;
+    border: 2px solid rgb(158, 92, 92);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 500px;
+    transition: transform 0.3s;
+}
+
+.name:hover, .email:hover, .phno:hover, .address:hover {
+    transform: translateY(-5px);
+}
+
+.name p, .email p, .phno p, .address p {
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 500;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.address p {
+    line-height: 1.8;
+}
